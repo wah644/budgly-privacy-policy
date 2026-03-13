@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Budgly – Privacy Policy</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f9f9f9;
+      color: #1a1a1a;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #1976D2;
+      color: #fff;
+      padding: 48px 24px 32px;
+      text-align: center;
+    }
+
+    header h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.5px; }
+    header p  { margin-top: 8px; opacity: 0.85; font-size: 0.95rem; }
+
+    main {
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 24px 64px;
+    }
+
+    section { margin-bottom: 36px; }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #1976D2;
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #e0e0e0;
+    }
+
+    p  { margin-bottom: 10px; }
+    ul { padding-left: 20px; margin-bottom: 10px; }
+    li { margin-bottom: 6px; }
+
+    .highlight {
+      background: #e3f2fd;
+      border-left: 4px solid #1976D2;
+      padding: 14px 18px;
+      border-radius: 4px;
+      margin-bottom: 10px;
+      font-weight: 500;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 0.8rem;
+      color: #888;
+      border-top: 1px solid #e0e0e0;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Budgly</h1>
+  <p>Privacy Policy</p>
+</header>
+
+<main>
+
+  <section>
+    <div class="highlight">
+      All your financial data stays on your device. Budgly never uploads, transmits, or shares any of your information with any server or third party — ever.
+    </div>
+  </section>
+
+  <section>
+    <h2>Last updated</h2>
+    <p>March 2026</p>
+  </section>
+
+  <section>
+    <h2>What Budgly does</h2>
+    <p>Budgly is a personal finance tracker that helps you monitor your income, expenses, and budgets. It can automatically detect bank transactions by reading messages from your bank — both SMS text messages and bank app push notifications.</p>
+  </section>
+
+  <section>
+    <h2>Data collection</h2>
+    <p>Budgly does <strong>not</strong> collect, store remotely, or transmit any personal data. Specifically:</p>
+    <ul>
+      <li>No data is sent to any server.</li>
+      <li>No analytics or crash reporting services are used.</li>
+      <li>No advertising SDKs are included.</li>
+      <li>No account registration or login is required.</li>
+    </ul>
+    <p>All financial records, account information, and transaction history are stored exclusively in a local database on your own device.</p>
+  </section>
+
+  <section>
+    <h2>Permissions explained</h2>
+
+    <p><strong>SMS (READ_SMS, RECEIVE_SMS)</strong><br>
+    Used solely to detect bank transaction messages and automatically create expense or income records. Only messages from senders you approve are processed. Budgly never reads personal SMS conversations.</p>
+
+    <p><strong>Notification Access</strong><br>
+    Used to detect bank transaction notifications from bank apps that send push notifications instead of, or in addition to, SMS. Only notifications from senders you approve are processed. Budgly does not read notifications from any other apps.</p>
+
+    <p><strong>POST_NOTIFICATIONS (Android 13+)</strong><br>
+    Used to show you alerts when new transactions are detected or when a backup completes or fails.</p>
+
+    <p>All permissions are optional. The app works without them — you can add transactions manually at any time.</p>
+  </section>
+
+  <section>
+    <h2>Data storage and backup</h2>
+    <p>Your data is stored in a local Room (SQLite) database on your device. The optional auto-backup feature writes an encrypted JSON file to a folder you choose on your device storage. Backups are never sent anywhere automatically.</p>
+  </section>
+
+  <section>
+    <h2>Third-party libraries</h2>
+    <p>Budgly uses the following open-source libraries, none of which collect or transmit user data:</p>
+    <ul>
+      <li>AndroidX Room – local database</li>
+      <li>AndroidX WorkManager – scheduled background tasks</li>
+      <li>MPAndroidChart – charts and graphs</li>
+      <li>Gson – JSON serialisation for backup/restore</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Children's privacy</h2>
+    <p>Budgly is not directed at children under 13. We do not knowingly collect any information from children.</p>
+  </section>
+
+  <section>
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, the updated version will be published at this URL with a new "Last updated" date.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Questions about this privacy policy? Open an issue or contact the developer through the app's Play Store listing.</p>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2026 Budgly. All rights reserved.
+</footer>
+
+</body>
+</html>
