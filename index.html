@@ -104,10 +104,10 @@
     <h2>Permissions explained</h2>
 
     <p><strong>SMS (READ_SMS, RECEIVE_SMS)</strong><br>
-    Used solely to detect bank transaction messages and automatically create expense or income records. Only messages from senders you approve are processed. Budgly never reads personal SMS conversations.</p>
+    Used solely to detect bank transaction messages and automatically create expense or income records. Android delivers all incoming SMS to the app so it can check the sender — only the content of messages from bank senders you have approved is ever parsed or stored. Messages from all other senders are ignored immediately.</p>
 
     <p><strong>Notification Access</strong><br>
-    Used to detect bank transaction notifications from bank apps that send push notifications instead of, or in addition to, SMS. Only notifications from senders you approve are processed. Budgly does not read notifications from any other apps.</p>
+    Used to detect bank transaction notifications from bank apps that send push notifications instead of, or in addition to, SMS. Android delivers all notification callbacks to the app so it can check the source — only notifications from bank senders you have approved are ever processed or stored. All other notifications are ignored immediately and never stored.</p>
 
     <p><strong>POST_NOTIFICATIONS (Android 13+)</strong><br>
     Used to show you alerts when new transactions are detected or when a backup completes or fails.</p>
@@ -117,7 +117,7 @@
 
   <section>
     <h2>Data storage and backup</h2>
-    <p>Your data is stored in a local Room (SQLite) database on your device. The optional auto-backup feature writes an encrypted JSON file to a folder you choose on your device storage. Backups are never sent anywhere automatically.</p>
+    <p>Your data is stored in a local Room (SQLite) database on your device. The optional auto-backup feature writes a JSON file to a folder you choose on your device storage. Backups are never sent anywhere automatically.</p>
   </section>
 
   <section>
