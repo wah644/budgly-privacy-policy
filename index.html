@@ -80,7 +80,7 @@
 
   <section>
     <h2>Last updated</h2>
-    <p>29 December 2026</p>
+    <p>31 December 2026</p>
   </section>
 
   <section>
@@ -104,15 +104,21 @@
     <h2>Permissions</h2>
 
     <p><strong>SMS (READ_SMS, RECEIVE_SMS)</strong><br>
-    Used solely to detect bank transaction messages and automatically create expense or income records. Android delivers all incoming SMS to the app so it can check the sender — only the content of messages from bank senders you have approved is ever parsed or stored. Messages from all other senders are ignored immediately.</p>
+    Used to find payment messages from your bank and log them. Budgly logs purchases only from bank senders you've set up. Android gives Budgly every new text, so it checks each one on your phone. A message that looks like a payment Budgly can't log yet, including one from a sender you haven't set up, is kept on your phone so Budgly can ask you about it. Anything else, such as personal messages and one-time codes, isn't kept. When you add a bank message yourself, Budgly shows your recent texts so you can pick one, and keeps only what you pick.</p>
 
     <p><strong>Notification Access</strong><br>
-    Used to detect bank transaction notifications from bank apps that send push notifications instead of, or in addition to, SMS. Android delivers all notification callbacks to the app so it can check the source — only notifications from bank senders you have approved are ever processed or stored. All other notifications are ignored immediately and never stored.</p>
+    Used for banks that send alerts from their app. Android gives Budgly every notification, and it checks each one on your phone in the same way. It keeps ones that look like bank messages, so you can set them up. Other notifications aren't kept.</p>
 
     <p><strong>POST_NOTIFICATIONS (Android 13+)</strong><br>
-    Used to show you alerts when new transactions are detected or when a backup completes or fails.</p>
+    Used to show you alerts when a transaction is found, when a message needs your help, or when a backup finishes or fails.</p>
 
     <p>All permissions are optional. The app works without them — you can add transactions manually at any time.</p>
+  </section>
+
+  <section>
+    <h2>Messages waiting for you</h2>
+    <p>Messages Budgly can't log yet are shown for up to two weeks. After that they're hidden, but the most recent ones (up to 60 payment messages and 40 bank notifications) stay stored on your phone until newer ones replace them, Budgly learns to read them, or you delete the app.</p>
+    <p>Messages with a card or account number you haven't linked are kept until you link it or dismiss them.</p>
   </section>
 
   <section>
@@ -132,6 +138,8 @@
     <ul>
       <li>AndroidX Room – local database</li>
       <li>AndroidX WorkManager – scheduled background tasks</li>
+      <li>Jetpack Compose and other AndroidX libraries – the app's screens</li>
+      <li>Kotlin coroutines – running tasks</li>
       <li>Gson – JSON serialisation for backup/restore</li>
     </ul>
   </section>
@@ -148,7 +156,7 @@
 
   <section>
     <h2>Contact</h2>
-    <p>Budgly is made by Wahaj Ahmed. Questions about this privacy policy: <a href="mailto:wahajahmed644@gmail.com">wahajahmed644@gmail.com</a></p>
+    <p>Budgly is made by Wahaj Ahmed. Questions about this privacy policy: <a href="mailto:wahajahmed464@gmail.com">wahajahmed464@gmail.com</a></p>
     <p>Need help with the app? See <a href="support.html">Budgly support</a>.</p>
   </section>
 
